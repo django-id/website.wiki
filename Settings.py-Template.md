@@ -189,9 +189,7 @@ EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
 SOCIALACCOUNT_PROVIDERS = {
     'github': {
         'SCOPE': [
-            'user',
-            'repo',
-            'read:org',
+           'user:email'
         ],
     }
 }
